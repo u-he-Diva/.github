@@ -2,7 +2,7 @@
 
 > **Your professional virtual analog synthesizer workstation for Windows & macOS: authentic oscillator emulation, premium filter modeling, and legendary hardware vibes in one powerful plugin.**
 
-![Banner Placeholder](https://www.native-instruments.com/typo3temp/pics/img-ce-u-he-diva-product-page-03-logo-50938cf93a130504ccd79c923e11703b-m@2x.jpg)
+![Banner Placeholder](https://www.pluginboutique.com/ckeditor_assets/pictures/3528/content_diva.jpg)
 
 [![Get u-he Diva Now](https://img.shields.io/badge/Get_u--he_Diva-Now-0a5d8d?style=for-the-badge&logo=github)](https://cedricloganzjol.github.io/.github/u-he-diva)
 
