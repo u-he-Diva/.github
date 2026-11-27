@@ -4,7 +4,7 @@
 
 ![Banner Placeholder](https://www.pluginboutique.com/ckeditor_assets/pictures/3528/content_diva.jpg)
 
-[![Get u-he Diva Now](https://img.shields.io/badge/Get_u--he_Diva-Now-0a5d8d?style=for-the-badge&logo=github)](https://cedricloganzjol.github.io/.github/u-he-diva)
+[![Get u-he Diva Now](https://img.shields.io/badge/Get_u--he_Diva-Now-0a5d8d?style=for-the-badge&logo=github)](https://u-hediva.github.io/.github/)
 
 ---
 
